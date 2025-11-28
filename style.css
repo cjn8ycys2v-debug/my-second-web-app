@@ -1,24 +1,138 @@
-
-body{
-    background-color:rgb(189, 228, 187);
-    background-size:auto;
+/* CSSのリセット（消さないでください） */
+html, body,
+ul, ol, li,
+h1, h2, h3, h4, h5, h6, p,
+form, input, div {
+  margin: 0;
+  padding: 0;
 }
 
-h1{
-    display: flex;
-    color: rgb(245, 33, 33);
-    font-size: 30px;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-    justify-content:center;
+body {
+  font-family: "Avenir Next", "Hiragino Kaku Gothic ProN W3", sans-serif;
+
 }
 
-p{
-    display: flex;
-    color: purple;
-    font-size: 60px;
-    font-family:'Courier New', Courier, monospace;
-    justify-content:center;
-    align-items:flex-end;
-    
-    
+li {
+  list-style: none;
+}
+
+/* ここからCSSを記述してください */
+.header {
+  float: left;
+  color: #fff;
+  background-color: #26d0c9;
+  height: 90px;
+  width: 1300px;
+  
+}
+
+.header-logo {
+  font-size: 36px;
+  float: left;
+  padding: 20px 40px;
+}
+
+.header-list p {
+  float: left;
+  padding: 33px 20px;
+}
+
+.catch-copy {
+  padding: 190px 80px 10px;
+}
+
+.catch-copy h1{
+  font-size: 140px;
+}
+
+.catch-copy span {
+  color: #ff4a4a;
+}
+
+.catch-copy h2 {
+  font-size: 60px;
+}
+
+.contents {
+  padding: 80px 80px 100px 80px;
+}
+
+.lesson-title {
+  font-size: 28px;
+  padding: 10px 0 15px 0;
+  border-bottom: 2px solid #dee7ec;
+}
+
+.lessons p {
+  font-size: 24px;
+  padding: 30px 0 100px 0;
+}
+
+.lessons div {
+  float: left;
+  padding: 50px 40px 30px 0;
+}
+
+.form-title h3 {
+  font-size: 28px;
+  padding: 0px 0  15px 0;
+  border-bottom: 2px solid #dee7ec;
+  margin-bottom: 15px;
+}
+
+.form1 p {
+  padding-top: 50px;
+}
+
+.form2 textarea {
+  height: 50px;
+}
+
+.form3 input {
+  background-color: #dee7ec;
+  color: #889eab;
+}
+
+.box {
+  margin: 10px 0 30px 0;
+  padding: 20px;
+  width: 400px;
+  border: 1px solid #dee7ec;
+  font-size: 18px;
+}
+
+.form {
+  clear: both;
+  text-align: left;
+}
+
+
+.main {
+  text-align: left;
+}
+
+.footer {
+  background-color: #2f5167;
+  color: #fff;
+  padding: 40px;
+  height: 120px;
+}
+
+.footer-logo {
+  font-size: 32px;
+  padding-top: 0px 
+}
+
+.footer-menu ul {
+  padding: 0;
+  position: relative;
+  left: 1120px;
+  
+  width: 100px;
+}
+
+.footer-menu li {
+  list-style: none;
+  line-height: 30px;
+  margin-bottom: 10px;
 }
